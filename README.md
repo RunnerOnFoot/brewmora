@@ -1,6 +1,6 @@
-# Brewmora
+# Brewmora Help Center
 
-**A self-service support site that lets a hardware company's customers fix device problems themselves, step by step, before they call support.**
+**A help center that lets a hardware company's customers fix device problems themselves, step by step, before they call support.**
 
 > Brewmora is a fictional coffee-equipment brand. The products, guides, logo and artwork are demo content.
 
